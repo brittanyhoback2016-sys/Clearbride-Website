@@ -4,134 +4,359 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Terms of Service — ClearBride</title>
-  <meta name="description" content="ClearBride Terms of Service." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;1,300;1,400&family=Dancing+Script:wght@500;600;700&family=Nunito:wght@300;400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
-    :root{--mountain:#1E2E38;--gold:#C9A84C;--teal-deep:#2D6B5E;--cloud:#F4F6F7;--stone:#C8D8DE;--ink:#121C22;--muted:#4A6070;}
-    *{margin:0;padding:0;box-sizing:border-box;}
-    body{font-family:'Nunito',sans-serif;background:var(--cloud);color:var(--ink);min-height:100vh;display:flex;flex-direction:column;}
-    .top-bar{background:var(--mountain);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
-    .logo{font-family:'Dancing Script',cursive;font-size:26px;font-weight:700;color:white;text-decoration:none;}
-    .logo span{color:var(--gold);}
-    .back-btn{font-size:12px;color:rgba(255,255,255,0.4);text-decoration:none;letter-spacing:0.08em;}
-    .back-btn:hover{color:rgba(255,255,255,0.7);}
-    .main{flex:1;padding:48px 24px 80px;max-width:720px;margin:0 auto;width:100%;}
-    .page-eyebrow{font-family:'Dancing Script',cursive;font-size:16px;color:var(--teal-deep);margin-bottom:8px;}
-    h1{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,44px);font-weight:300;color:var(--ink);margin-bottom:8px;}
-    .updated{font-size:12px;color:var(--muted);margin-bottom:40px;}
-    .section{margin-bottom:32px;padding-bottom:32px;border-bottom:1px solid var(--stone);}
-    .section:last-of-type{border-bottom:none;}
-    .section h2{font-family:'Playfair Display',serif;font-size:18px;font-weight:400;color:var(--ink);margin-bottom:12px;}
-    .section p,.section li{font-size:14px;font-weight:300;color:var(--muted);line-height:2;margin-bottom:8px;}
-    .section ul{padding-left:20px;}
-    .section a{color:var(--teal-deep);}
-    .highlight{color:var(--ink);font-weight:400;}
-    .footer-note{background:var(--mountain);padding:16px 20px;margin-top:32px;font-size:12px;color:rgba(255,255,255,0.4);text-align:center;line-height:1.8;border-radius:10px;}
-    footer{background:var(--mountain);padding:20px 24px;text-align:center;margin-top:auto;}
-    footer p{font-size:11px;color:rgba(255,255,255,0.2);letter-spacing:0.06em;}
-    footer a{color:rgba(255,255,255,0.3);text-decoration:none;}
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:   #2C2825;
+      --mink:  #8C7B6B;
+      --gold:  #B8935A;
+      --forest: #2F5A3E;
+      --warm:  #FAF9F7;
+      --line:  #E8E0D5;
+      --taupe: #C4B8A8;
+    }
+
+    body {
+      background: var(--warm);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+    }
+
+    /* ── Header ── */
+    header {
+      border-bottom: 1px solid var(--line);
+      padding: 28px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: white;
+    }
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 300;
+      color: var(--ink);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+    .logo span { color: var(--gold); }
+    header nav a {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mink);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    header nav a:hover { color: var(--gold); }
+
+    /* ── Hero ── */
+    .hero {
+      text-align: center;
+      padding: 80px 40px 64px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(36px, 6vw, 56px);
+      font-weight: 300;
+      color: var(--ink);
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+    .hero-sub {
+      font-size: 14px;
+      color: var(--mink);
+      max-width: 480px;
+      margin: 0 auto;
+      line-height: 1.9;
+    }
+    .ornament {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      justify-content: center;
+      margin: 32px auto 0;
+    }
+    .ornament-line { height: 1px; width: 48px; background: var(--gold); opacity: 0.4; }
+    .ornament-dot  { width: 4px; height: 4px; border-radius: 50%; background: var(--gold); opacity: 0.6; }
+
+    /* ── Content ── */
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 40px 100px;
+    }
+
+    .updated {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      margin-bottom: 56px;
+    }
+
+    section { margin-bottom: 52px; }
+
+    section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    section h2::before {
+      content: '';
+      display: inline-block;
+      width: 22px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.6;
+      flex-shrink: 0;
+    }
+
+    section p {
+      font-size: 14px;
+      color: #4A3F38;
+      line-height: 2;
+      margin-bottom: 14px;
+    }
+    section p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0;
+    }
+    ul li {
+      font-size: 14px;
+      color: #4A3F38;
+      line-height: 2;
+      padding-left: 20px;
+      position: relative;
+    }
+    ul li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      font-size: 8px;
+      color: var(--gold);
+      top: 8px;
+      opacity: 0.7;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--line);
+      margin: 52px 0;
+    }
+
+    a { color: var(--forest); text-decoration: none; font-weight: 400; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 32px 36px;
+      margin-top: 52px;
+      text-align: center;
+    }
+    .contact-card p {
+      font-size: 13px;
+      color: var(--mink);
+      margin-bottom: 12px;
+    }
+    .contact-card a {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--gold);
+    }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 40px;
+      text-align: center;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--taupe);
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 20px 24px; }
+      .hero  { padding: 56px 24px 48px; }
+      .content { padding: 48px 24px 80px; }
+      footer { padding: 24px; }
+    }
+      .short { background: #F6F9F2; border: 1px solid #C7D5BC; border-radius: 14px; padding: 22px 26px; margin-bottom: 52px; }
+    .short h2 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 500; margin-bottom: 8px; color: var(--forest); }
+    .short li, section li { color: #2F3A30; }
+    header nav a + a { margin-left: 22px; }
+    strong { font-weight: 500; color: var(--ink); }
   </style>
 </head>
 <body>
-<div class="top-bar">
-  <a href="/" class="logo">Clear<span>Bride</span></a>
-  <a href="https://clearbride.app" class="back-btn">← Back to app</a>
-</div>
-<div class="main">
-  <div class="page-eyebrow">Legal ✦</div>
-  <h1>Terms of Service</h1>
-  <p class="updated">Last updated: October 6, 2026</p>
 
-  <div class="section">
-    <h2>1. Acceptance of Terms</h2>
-    <p>By accessing or using ClearBride ("the App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the App.</p>
+  <header>
+    <a class="logo" href="https://clearbride.app">Clear<span>Bride</span></a>
+    <nav><a href="/privacy.html">Privacy</a><a href="https://clearbride.app">Back to App</a></nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-eyebrow">Legal</div>
+    <h1>Terms of Service</h1>
+    <p class="hero-sub">Plain terms for a calm plan: what's free, how Premium and the free trial work, and how to cancel.</p>
+    <div class="ornament">
+      <div class="ornament-line"></div>
+      <div class="ornament-dot"></div>
+      <div class="ornament-line"></div>
+    </div>
   </div>
 
-  <div class="section">
-    <h2>2. Description of Service</h2>
-    <p>ClearBride is a wedding planning application that provides AI-powered tools, guest management, budget tracking, vendor discovery, digital invitations, wedding website creation, and related planning features. The App is available at clearbride.app in any web browser (including as an installable desktop app), on Android through Google Play, and as an installable web app on iOS.</p>
+  <div class="content">
+
+    <div class="updated">Last updated: November 27, 2026</div>
+
+    <section>
+      <h2>1. Agreement</h2>
+      <p>These Terms of Service (&quot;Terms&quot;) are an agreement between you and ClearBride (&quot;ClearBride&quot;, &quot;we&quot;, &quot;us&quot;), the wedding planning app at clearbride.app and in the ClearBride mobile apps. By creating an account or using ClearBride, you agree to these Terms and to our Privacy Policy. If you don&#x27;t agree, please don&#x27;t use ClearBride.</p>
+      <p>You must be at least 18 years old to create an account or buy Premium.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>2. Your account</h2>
+      <ul>
+        <li>Keep your password private. You&#x27;re responsible for what happens in your account.</li>
+        <li>If you invite a partner, they can see and edit your shared wedding plan. You can remove their access at any time.</li>
+        <li>Please give accurate information, and tell us at <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a> if you think someone else has used your account.</li>
+      </ul>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>3. The free plan</h2>
+      <p>Planning your wedding in ClearBride is free, with no trial and no card needed. The free plan covers the essentials of planning your wedding, with a limited amount of AI help. We may change what the free plan includes, but we&#x27;ll never delete your wedding plan because you don&#x27;t pay.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>4. Premium and the free trial</h2>
+      <p>Premium adds unlimited AI help, planning for every event, and unlimited website design help. Premium costs $79 a year or $9.99 a month in US dollars, plus any tax that applies. The price is always shown before you buy.</p>
+      <p><strong>Free trial.</strong> You can try Premium free for 14 days, once per person. To start the trial you add a card through our payment provider, Stripe. Nothing is charged on the day you start. Unless you cancel before the trial ends, your card is charged the price of the plan you chose (yearly or monthly) automatically on the day the trial ends, and Premium continues.</p>
+      <p><strong>Reminder.</strong> We&#x27;ll email you 3 days before your trial ends, and send a phone notification if you&#x27;ve turned them on. The reminder shows the date and the amount, with a link straight to Cancel trial.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>5. Automatic renewal</h2>
+      <p>Premium renews automatically, every year for the yearly plan or every month for the monthly plan, and your card is charged at the start of each new period until you cancel. If the price ever changes, we&#x27;ll tell you by email before it applies to you, and you can cancel before then.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>6. Cancelling</h2>
+      <p>You can cancel any time, in a couple of taps, with no phone call and no email needed:</p>
+      <ul>
+        <li>Free trial: Settings, then Account, then Cancel trial. You won&#x27;t be charged, and Premium stays on until the trial end date.</li>
+        <li>Subscription: Settings, then Account, then Cancel subscription. You won&#x27;t be charged again, and Premium stays on until the end of the period you&#x27;ve paid for.</li>
+        <li>If you bought Premium through the Apple App Store or Google Play, cancel in your Apple or Google account settings. Their terms apply to those purchases.</li>
+      </ul>
+      <p>When Premium ends you&#x27;re back on the free plan, with your whole wedding plan kept. You can also email <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a> and we&#x27;ll cancel for you.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>7. Refunds</h2>
+      <p>Payments are non-refundable, except where the law requires a refund. If you think you were charged by mistake, email <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a> and we&#x27;ll look into it promptly.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>8. Your content</h2>
+      <p>Your wedding plan is yours. You keep ownership of everything you add, including guest details, notes, photos, contracts and website content. You give us permission to store, process and display it only so we can run ClearBride for you, for example syncing it to your partner, publishing the wedding website you choose to publish, or sending it to our AI provider when you use an AI feature.</p>
+      <p>You&#x27;re responsible for the information you add about other people, such as guests and vendors, and for having a fair reason to use it for your wedding.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>9. Your wedding website and RSVPs</h2>
+      <p>When you publish your wedding website, anyone with its link can see it. Guests who reply to RSVPs are sharing their answers with you through ClearBride. Please don&#x27;t publish anything you don&#x27;t have the right to share.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>10. AI features and vendor information</h2>
+      <p>AI help, contract summaries and vendor suggestions can be wrong or incomplete. They&#x27;re a helpful starting point, not legal, financial or professional advice. Always check important details, such as contract terms, prices, dates and deadlines, directly with your vendors.</p>
+      <p>Vendor details, reviews and ratings come from Google and the vendors themselves. We don&#x27;t recommend or guarantee any vendor, and we&#x27;re not part of any agreement you make with a vendor.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>11. Fair use</h2>
+      <p>Please don&#x27;t:</p>
+      <ul>
+        <li>use ClearBride for anything unlawful, or to send spam or harass anyone;</li>
+        <li>try to get into other people&#x27;s accounts or data, or to break, overload or reverse-engineer the app;</li>
+        <li>copy or scrape ClearBride, or resell it;</li>
+        <li>create extra accounts to get more free trials.</li>
+      </ul>
+      <p>We may suspend or close an account that breaks these rules. Where we reasonably can, we&#x27;ll warn you first and give you a chance to export your data.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>12. Changes to ClearBride</h2>
+      <p>We&#x27;re always improving ClearBride, so features may change. We work hard to keep it running and your data safe, but we can&#x27;t promise it will always be available or free of errors.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>13. Disclaimers</h2>
+      <p>ClearBride is provided &quot;as is&quot; and &quot;as available&quot;. To the fullest extent the law allows, we make no warranties beyond those stated in these Terms, including any implied warranties of merchantability, fitness for a particular purpose or non-infringement.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>14. Limitation of liability</h2>
+      <p>To the fullest extent the law allows, ClearBride is not liable for indirect, incidental, special or consequential losses, or for lost profits, lost data or vendor problems. Our total liability for any claim about ClearBride is limited to the greater of the amount you paid us in the 12 months before the claim and US $50. Nothing in these Terms limits liability that can&#x27;t be limited under the law, or any rights you have as a consumer that can&#x27;t be waived.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>15. Closing your account</h2>
+      <p>You can delete your account any time in Settings, then Account, then Delete account. Deleting your account ends any free trial or subscription straight away, so you won&#x27;t be charged again, and permanently deletes your account and everything in it, as described in our Privacy Policy. Time left on a paid period is not refunded, except where the law requires it.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>16. Governing law</h2>
+      <p>These Terms are governed by the laws of the State of Colorado, USA, without regard to its conflict-of-law rules. Any dispute will be handled in the state or federal courts located in Colorado, unless the law where you live gives you the right to bring a claim in your local courts.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>17. Changes to these Terms</h2>
+      <p>We may update these Terms from time to time. If a change is significant, such as a change to pricing or renewals, we&#x27;ll tell you in the app or by email before it takes effect. The date at the top always shows the latest version.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>18. Contact</h2>
+      <p>Questions about these Terms? Email <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a>. We read every message.</p>
+    </section>
+
+    <div class="contact-card">
+      <p>Questions? We read every message.</p>
+      <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a>
+    </div>
+
   </div>
 
-  <div class="section">
-    <h2>3. Account Registration</h2>
-    <p>To use ClearBride, you must create an account with a valid email address and password. You are responsible for maintaining the security of your account and all activity that occurs under it. You must be 18 years or older to create an account.</p>
-  </div>
+  <footer>
+    &copy; 2026 ClearBride &nbsp;·&nbsp; <a href="/terms.html">Terms</a> &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="https://clearbride.app">clearbride.app</a>
+  </footer>
 
-  <div class="section">
-    <h2>4. Subscription and Billing</h2>
-    <p>ClearBride offers a <span class="highlight">free plan</span> at no cost, with no time limit. The free plan includes core wedding planning tools and a limited number of uses of AI-powered features. Planning for events other than the wedding itself (for example a bridal shower, bachelorette or rehearsal dinner) is view-only on the free plan.</p>
-    <p>Each account may start one <span class="highlight">14-day Premium trial</span>, at a time of your choosing, with no payment card required. The trial begins only when you start it in the App. When it ends, your account returns to the free plan automatically and your data is kept. <span class="highlight">ClearBride Premium</span> adds unlimited AI features and full planning for every event:</p>
-    <ul>
-      <li><span class="highlight">Monthly plan:</span> $9.99/month, billed monthly</li>
-      <li><span class="highlight">Annual plan:</span> $79/year, billed annually</li>
-    </ul>
-    <p>Payments are processed securely by Stripe. Subscriptions auto-renew unless cancelled before the renewal date. You may cancel at any time through the app settings; Premium continues until the end of the billing period, after which your account returns to the free plan. No refunds are issued for partial billing periods. Partner access is always free.</p>
-  </div>
-
-  <div class="section">
-    <h2>5. Acceptable Use</h2>
-    <p>You agree not to:</p>
-    <ul>
-      <li>Use the App for any unlawful purpose</li>
-      <li>Attempt to gain unauthorized access to any part of the service</li>
-      <li>Upload malicious content or attempt to disrupt the service</li>
-      <li>Share your account credentials with others (except the partner invite feature)</li>
-      <li>Reverse engineer, copy, or redistribute any part of the App</li>
-    </ul>
-  </div>
-
-  <div class="section">
-    <h2>6. Your Content</h2>
-    <p>You retain ownership of all content you create in ClearBride — your guest list, wedding details, vows, notes, and any other data you enter. By using the App, you grant ClearBride a limited license to store and process this content solely to provide the service to you. We do not claim ownership of your content and do not use it for any purpose beyond operating the App.</p>
-  </div>
-
-  <div class="section">
-    <h2>7. AI Features</h2>
-    <p>ClearBride uses Anthropic's Claude AI to power certain features. AI-generated content (vows, vendor suggestions, contract summaries) is provided as a starting point and should be reviewed and personalised by you. AI outputs are not guaranteed to be accurate, complete, or suitable for your specific circumstances. ClearBride is not responsible for decisions made based on AI-generated content.</p>
-  </div>
-
-  <div class="section">
-    <h2>8. Data and Privacy</h2>
-    <p>Your use of the App is also governed by our <a href="/privacy">Privacy Policy</a>, which is incorporated into these Terms by reference. Please review it carefully.</p>
-  </div>
-
-  <div class="section">
-    <h2>9. Disclaimer of Warranties</h2>
-    <p>ClearBride is provided "as is" without warranties of any kind, express or implied. We do not warrant that the App will be uninterrupted, error-free, or free of viruses. We are not responsible for vendor information, prices, availability, or quality — all vendor decisions are yours alone.</p>
-  </div>
-
-  <div class="section">
-    <h2>10. Limitation of Liability</h2>
-    <p>To the fullest extent permitted by law, ClearBride and its operators shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the App. Our total liability to you for any claim shall not exceed the amount you paid to us in the 12 months preceding the claim.</p>
-  </div>
-
-  <div class="section">
-    <h2>11. Termination</h2>
-    <p>You may delete your account at any time through the App settings. We reserve the right to suspend or terminate accounts that violate these Terms. Upon termination, your data will be permanently deleted as described in our Privacy Policy.</p>
-  </div>
-
-  <div class="section">
-    <h2>12. Changes to These Terms</h2>
-    <p>We may update these Terms from time to time. Significant changes will be communicated by updating the date above. Continued use of the App after changes constitutes acceptance of the updated Terms.</p>
-  </div>
-
-  <div class="section">
-    <h2>13. Governing Law</h2>
-    <p>These Terms are governed by the laws of the State of Colorado, United States. Any disputes shall be resolved in the courts of Colorado.</p>
-  </div>
-
-  <div class="section">
-    <h2>14. Contact</h2>
-    <p><span class="highlight">ClearBride</span><br/>
-    Email: <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a><br/>
-    Website: <a href="https://clearbride.app">clearbride.app</a></p>
-  </div>
-
-  <div class="footer-note">✦ ClearBride · clearbride.app · Built in Colorado · by a bride, for brides.</div>
-</div>
-<footer>
-  <p>© 2026 ClearBride™ · <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a> · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></p>
-</footer>
 </body>
 </html>

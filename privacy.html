@@ -4,154 +4,364 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — ClearBride</title>
-  <meta name="description" content="ClearBride Privacy Policy — how we collect, use, and protect your data." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;1,300;1,400&family=Dancing+Script:wght@500;600;700&family=Nunito:wght@300;400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
-    :root{--mountain:#1E2E38;--gold:#C9A84C;--teal-deep:#2D6B5E;--cloud:#F4F6F7;--parchment:#EAE4DC;--stone:#C8D8DE;--ink:#121C22;--muted:#4A6070;}
-    *{margin:0;padding:0;box-sizing:border-box;}
-    body{font-family:'Nunito',sans-serif;background:var(--cloud);color:var(--ink);min-height:100vh;display:flex;flex-direction:column;}
-    .top-bar{background:var(--mountain);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
-    .logo{font-family:'Dancing Script',cursive;font-size:26px;font-weight:700;color:white;text-decoration:none;}
-    .logo span{color:var(--gold);}
-    .back-btn{font-size:12px;color:rgba(255,255,255,0.4);text-decoration:none;letter-spacing:0.08em;}
-    .back-btn:hover{color:rgba(255,255,255,0.7);}
-    .main{flex:1;padding:48px 24px 80px;max-width:720px;margin:0 auto;width:100%;}
-    .page-eyebrow{font-family:'Dancing Script',cursive;font-size:16px;color:var(--teal-deep);margin-bottom:8px;}
-    h1{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,44px);font-weight:300;color:var(--ink);margin-bottom:8px;}
-    .updated{font-size:12px;color:var(--muted);margin-bottom:40px;}
-    .section{margin-bottom:32px;padding-bottom:32px;border-bottom:1px solid var(--stone);}
-    .section:last-of-type{border-bottom:none;}
-    .section h2{font-family:'Playfair Display',serif;font-size:18px;font-weight:400;color:var(--ink);margin-bottom:12px;}
-    .section p,.section li{font-size:14px;font-weight:300;color:var(--muted);line-height:2;margin-bottom:8px;}
-    .section ul{padding-left:20px;}
-    .section a{color:var(--teal-deep);}
-    .highlight{color:var(--ink);font-weight:400;}
-    .footer-note{background:var(--mountain);borderRadius:10px;padding:16px 20px;margin-top:32px;font-size:12px;color:rgba(255,255,255,0.4);text-align:center;line-height:1.8;border-radius:10px;}
-    footer{background:var(--mountain);padding:20px 24px;text-align:center;margin-top:auto;}
-    footer p{font-size:11px;color:rgba(255,255,255,0.2);letter-spacing:0.06em;}
-    footer a{color:rgba(255,255,255,0.3);text-decoration:none;}
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:   #2C2825;
+      --mink:  #8C7B6B;
+      --gold:  #B8935A;
+      --forest: #2F5A3E;
+      --warm:  #FAF9F7;
+      --line:  #E8E0D5;
+      --taupe: #C4B8A8;
+    }
+
+    body {
+      background: var(--warm);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+    }
+
+    /* ── Header ── */
+    header {
+      border-bottom: 1px solid var(--line);
+      padding: 28px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: white;
+    }
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 300;
+      color: var(--ink);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+    .logo span { color: var(--gold); }
+    header nav a {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mink);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    header nav a:hover { color: var(--gold); }
+
+    /* ── Hero ── */
+    .hero {
+      text-align: center;
+      padding: 80px 40px 64px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(36px, 6vw, 56px);
+      font-weight: 300;
+      color: var(--ink);
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+    .hero-sub {
+      font-size: 14px;
+      color: var(--mink);
+      max-width: 480px;
+      margin: 0 auto;
+      line-height: 1.9;
+    }
+    .ornament {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      justify-content: center;
+      margin: 32px auto 0;
+    }
+    .ornament-line { height: 1px; width: 48px; background: var(--gold); opacity: 0.4; }
+    .ornament-dot  { width: 4px; height: 4px; border-radius: 50%; background: var(--gold); opacity: 0.6; }
+
+    /* ── Content ── */
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 40px 100px;
+    }
+
+    .updated {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      margin-bottom: 56px;
+    }
+
+    section { margin-bottom: 52px; }
+
+    section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    section h2::before {
+      content: '';
+      display: inline-block;
+      width: 22px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.6;
+      flex-shrink: 0;
+    }
+
+    section p {
+      font-size: 14px;
+      color: #4A3F38;
+      line-height: 2;
+      margin-bottom: 14px;
+    }
+    section p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0;
+    }
+    ul li {
+      font-size: 14px;
+      color: #4A3F38;
+      line-height: 2;
+      padding-left: 20px;
+      position: relative;
+    }
+    ul li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      font-size: 8px;
+      color: var(--gold);
+      top: 8px;
+      opacity: 0.7;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--line);
+      margin: 52px 0;
+    }
+
+    a { color: var(--forest); text-decoration: none; font-weight: 400; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 32px 36px;
+      margin-top: 52px;
+      text-align: center;
+    }
+    .contact-card p {
+      font-size: 13px;
+      color: var(--mink);
+      margin-bottom: 12px;
+    }
+    .contact-card a {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--gold);
+    }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 40px;
+      text-align: center;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--taupe);
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 20px 24px; }
+      .hero  { padding: 56px 24px 48px; }
+      .content { padding: 48px 24px 80px; }
+      footer { padding: 24px; }
+    }
+      .short { background: #F6F9F2; border: 1px solid #C7D5BC; border-radius: 14px; padding: 22px 26px; margin-bottom: 52px; }
+    .short h2 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 500; margin-bottom: 8px; color: var(--forest); }
+    .short li, section li { color: #2F3A30; }
+    header nav a + a { margin-left: 22px; }
+    strong { font-weight: 500; color: var(--ink); }
   </style>
 </head>
 <body>
-<div class="top-bar">
-  <a href="/" class="logo">Clear<span>Bride</span></a>
-  <a href="https://clearbride.app" class="back-btn">← Back to app</a>
-</div>
-<div class="main">
-  <div class="page-eyebrow">Legal ✦</div>
-  <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: October 4, 2026</p>
 
-  <div class="section">
-    <h2>1. Who We Are</h2>
-    <p>ClearBride ("we", "our", or "us") is a wedding planning application available at <span class="highlight">clearbride.app</span>. We are operated as an independent application. For privacy questions, contact us at <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a>.</p>
+  <header>
+    <a class="logo" href="https://clearbride.app">Clear<span>Bride</span></a>
+    <nav><a href="/terms.html">Terms</a><a href="https://clearbride.app">Back to App</a></nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-eyebrow">Legal</div>
+    <h1>Privacy Policy</h1>
+    <p class="hero-sub">Your wedding is personal. We treat your data the same way, with care, discretion and complete transparency.</p>
+    <div class="ornament">
+      <div class="ornament-line"></div>
+      <div class="ornament-dot"></div>
+      <div class="ornament-line"></div>
+    </div>
   </div>
 
-  <div class="section">
-    <h2>2. Information We Collect</h2>
-    <p><span class="highlight">Information you provide directly:</span></p>
-    <ul>
-      <li>Email address and password (for account creation)</li>
-      <li>Wedding details (name, date, budget, venue)</li>
-      <li>Guest list information (names, email addresses, meal preferences, RSVP status)</li>
-      <li>Vendor information and contracts you upload</li>
-      <li>Personal notes, vows, and ceremony content you create</li>
-      <li>Payment information (processed securely by Stripe — we never see your card details)</li>
-    </ul>
-    <p style="margin-top:16px;"><span class="highlight">Information collected automatically:</span></p>
-    <ul>
-      <li>Device type and browser information</li>
-      <li>App usage patterns (which features you use)</li>
-      <li>Push notification preferences</li>
-    </ul>
+  <div class="content">
+
+    <div class="updated">Last updated: November 27, 2026</div>
+
+    <div class="short">
+      <h2>The short version</h2>
+      <ul>
+        <li>We never sell your data or share it with advertisers.</li>
+        <li>Your wedding plan is visible only to you and a partner you invite.</li>
+        <li>AI features receive only what each request needs, and it isn&#x27;t used for training.</li>
+        <li>We never see your card number. Stripe handles payments.</li>
+        <li>You can export or delete everything at any time.</li>
+      </ul>
+    </div>
+    <section>
+      <h2>1. Who we are</h2>
+      <p>ClearBride (&quot;we&quot;, &quot;us&quot;) is a wedding planning app at clearbride.app and in the ClearBride mobile apps. This policy explains what we collect, why, and the choices you have. Questions? Email <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a>.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>2. Information we collect</h2>
+      <p>Information you give us:</p>
+      <ul>
+        <li>Account details: your email address and password (passwords are stored hashed, never in plain text).</li>
+        <li>Your wedding plan: dates, venue, budget, tasks, timeline, ceremony, seating, notes, vendors and contracts you upload.</li>
+        <li>Guest information: names, contact details, meal choices and RSVP answers, added by you, your partner or your guests.</li>
+        <li>Photos and content for your wedding website.</li>
+        <li>Messages you send us, such as feedback, ideas and support requests.</li>
+      </ul>
+      <p>Information collected automatically:</p>
+      <ul>
+        <li>Device and browser type, and basic usage (such as which features are used) to keep the app working well.</li>
+        <li>Notification settings, and a device token if you turn phone notifications on.</li>
+      </ul>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>3. How we use it</h2>
+      <p>We use your information only to run and improve ClearBride:</p>
+      <ul>
+        <li>to keep your wedding plan saved and in sync across your devices and with your partner;</li>
+        <li>to power the AI features you choose to use;</li>
+        <li>to collect RSVPs and publish the wedding website you choose to publish;</li>
+        <li>to process Premium payments and run the free trial;</li>
+        <li>to send emails about your account, such as your welcome email, the reminder 3 days before a free trial ends and cancellation confirmations, plus planning tips you can unsubscribe from at any time;</li>
+        <li>to send the phone notifications you&#x27;ve turned on;</li>
+        <li>to answer your messages and fix problems.</li>
+      </ul>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>4. AI features</h2>
+      <p>ClearBride uses Anthropic&#x27;s Claude AI for writing help (such as vows and thank-you notes), the contract scanner, vendor suggestions and price checks, and website design help. When you use one of these, only the content needed for that request is sent to Anthropic, such as the contract you upload or the vendor type and area you search. We never send your whole account or guest list. Anthropic does not use this content to train its models.</p>
+      <p>The Ask ClearBride help inside the app runs on your device and doesn&#x27;t send your questions to any AI service.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>5. Vendor search (Google)</h2>
+      <p>Vendor search uses Google Maps Platform. Only the vendor type and the location you type are sent to Google, never your name, guests or account details. Google&#x27;s reviews, ratings and opening hours are shown live and are not stored by ClearBride. When you save a vendor, we keep only Google&#x27;s place ID with it.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>6. Payments</h2>
+      <p>Payments and free trials are handled by Stripe. When you start a trial or subscribe, you enter your card on Stripe&#x27;s secure page. We never see or store your card number. Stripe tells us your plan, trial dates and payment status, and we keep a record of your trial so each person gets one.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>7. Exports</h2>
+      <p>When you export a list on a phone, the file is placed in your own private storage folder with a link that expires after 10 minutes, and the file is deleted automatically a few minutes later.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>8. Storage and security</h2>
+      <p>Your data is stored with Supabase, encrypted in transit (HTTPS) and at rest. Row-level security means your wedding plan can only be reached by you and a partner you invite.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>9. Who we share it with</h2>
+      <p>We never sell your information, and we never share it with advertisers. We use these service providers to run ClearBride, each bound by its own privacy terms:</p>
+      <ul>
+        <li>Supabase: database, sign-in, file storage and server functions</li>
+        <li>Vercel: app hosting</li>
+        <li>Anthropic: AI features (only the content of each request)</li>
+        <li>Google Maps Platform: vendor search (only the vendor type and location)</li>
+        <li>Stripe: payments and free trials</li>
+        <li>Resend: account and reminder emails</li>
+        <li>Firebase (Google): phone notifications</li>
+      </ul>
+      <p>We may also share information if the law requires it, or to protect the safety of our users.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>10. Your partner and guests</h2>
+      <p>A partner you invite can see and edit your shared wedding plan, and you can remove their access at any time. Guest information is visible only to you and your partner. Guests can email <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a> to ask for their details to be removed.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>11. How long we keep it</h2>
+      <p>We keep your data while your account is open. When you delete your account (Settings, then Account, then Delete account), everything is permanently deleted: your login, wedding plan, guests, website, photos, contracts, exports and your subscription record. Any free trial or subscription is cancelled with Stripe at the same moment. Copies in backups are removed within 30 days. Stripe keeps its own records of past payments, as the law requires.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>12. Your rights</h2>
+      <p>You can see, change, export and delete your information in the app at any time. Depending on where you live, including the EEA, the UK and US states such as Colorado and California, you may also have the right to access, correct, delete or move your data, and to object to or limit how it&#x27;s used. Email <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a> and we&#x27;ll respond within 30 days. You can also complain to your local data protection authority.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>13. Children</h2>
+      <p>ClearBride is for adults planning a wedding and is not directed at children under 13. If you believe a child has given us information, email us and we&#x27;ll delete it promptly.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>14. Changes to this policy</h2>
+      <p>If we make a significant change, we&#x27;ll tell you in the app or by email. The date at the top always shows the latest version.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>15. Contact</h2>
+      <p>Questions about your privacy or data? Email <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a>.</p>
+    </section>
+
+    <div class="contact-card">
+      <p>Questions? We read every message.</p>
+      <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a>
+    </div>
+
   </div>
 
-  <div class="section">
-    <h2>3. How We Use Your Information</h2>
-    <p>We use the information we collect to:</p>
-    <ul>
-      <li>Provide and sync your wedding planning data across devices</li>
-      <li>Generate AI-powered features (vow writing, vendor recommendations, contract analysis)</li>
-      <li>Send push notifications you have opted into</li>
-      <li>Process payments for app access</li>
-      <li>Respond to support requests</li>
-      <li>Improve the app based on how it is used</li>
-    </ul>
-  </div>
+  <footer>
+    &copy; 2026 ClearBride &nbsp;·&nbsp; <a href="/terms.html">Terms</a> &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="https://clearbride.app">clearbride.app</a>
+  </footer>
 
-  <div class="section">
-    <h2>4. AI Features</h2>
-    <p>ClearBride uses Anthropic's Claude AI to power features including the contract scanner and vendor recommendations. When you use these features, relevant content you provide (such as contract text or vendor search queries) is sent to Anthropic's API for processing. This data is used solely to generate your requested output and is not used to train AI models. Anthropic's privacy policy applies to this processing and is available at <a href="https://anthropic.com/privacy" target="_blank">anthropic.com/privacy</a>.</p>
-  </div>
-
-  <div class="section">
-    <h2>5. Data Storage and Security</h2>
-    <p>Your data is stored securely using Supabase, a hosted database platform with enterprise-grade security. All data is encrypted in transit using HTTPS and at rest. Your account is protected by your password, which is hashed and never stored in plain text. We recommend using a strong, unique password for your account.</p>
-  </div>
-
-  <div class="section">
-    <h2>6. Partner Collaboration</h2>
-    <p>If you invite a partner to collaborate on your wedding plan, they will have access to all shared planning data including your guest list, budget, tasks, and vendor information. Your partner's name is stored only on their device and is not shared. You can remove a partner's access at any time through the Partner settings.</p>
-  </div>
-
-  <div class="section">
-    <h2>7. Payments</h2>
-    <p>Payments for app access are processed by Stripe. We receive confirmation that a payment was made, but we never receive or store your payment card details. Stripe's privacy policy governs the payment processing and is available at <a href="https://stripe.com/privacy" target="_blank">stripe.com/privacy</a>.</p>
-  </div>
-
-  <div class="section">
-    <h2>8. Data Sharing</h2>
-    <p>We do not sell your personal information. We do not share your data with advertisers. We share data only with the following service providers who help us operate the app:</p>
-    <ul>
-      <li><span class="highlight">Supabase</span> — data storage and authentication</li>
-      <li><span class="highlight">Anthropic</span> — AI feature processing</li>
-      <li><span class="highlight">Stripe</span> — payment processing</li>
-      <li><span class="highlight">Firebase (Google)</span> — push notifications</li>
-      <li><span class="highlight">Vercel</span> — app hosting</li>
-    </ul>
-    <p>We may disclose your information if required by law or to protect the rights and safety of our users.</p>
-  </div>
-
-  <div class="section">
-    <h2>9. Data Retention</h2>
-    <p>We retain your data for as long as your account is active. If you delete your account or reset your data through the app, your information is permanently deleted from our servers. Some information may be retained in backups for up to 30 days after deletion. To prevent abuse of free trials, we retain a minimal record (email address and trial status only) after account deletion for the purpose of trial eligibility tracking. This does not include any wedding planning data.</p>
-  </div>
-
-  <div class="section">
-    <h2>10. Your Rights</h2>
-    <p>Depending on your location, you may have the right to:</p>
-    <ul>
-      <li>Access the personal information we hold about you</li>
-      <li>Request correction of inaccurate information</li>
-      <li>Request deletion of your information</li>
-      <li>Object to or restrict processing of your information</li>
-      <li>Data portability</li>
-    </ul>
-    <p>To exercise any of these rights, contact us at <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a>.</p>
-  </div>
-
-  <div class="section">
-    <h2>11. Children's Privacy</h2>
-    <p>ClearBride is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, please contact us and we will delete it promptly.</p>
-  </div>
-
-  <div class="section">
-    <h2>12. Changes to This Policy</h2>
-    <p>We may update this privacy policy from time to time. We will notify you of significant changes by updating the date at the top of this policy. Your continued use of the app after changes constitutes acceptance of the updated policy.</p>
-  </div>
-
-  <div class="section">
-    <h2>13. Contact Us</h2>
-    <p><span class="highlight">ClearBride</span><br/>
-    Email: <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a><br/>
-    Website: <a href="https://clearbride.app">clearbride.app</a></p>
-  </div>
-
-  <div class="footer-note">✦ ClearBride · clearbride.app · Your data is encrypted and never sold.</div>
-</div>
-<footer>
-  <p>© 2026 ClearBride™ · <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a> · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></p>
-</footer>
 </body>
 </html>
