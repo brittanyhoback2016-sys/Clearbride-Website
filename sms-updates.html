@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding-Day Text Updates — ClearBride</title>
+  <link rel="canonical" href="https://www.clearbride.com/sms-updates" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:   #2C2825;
+      --mink:  #8C7B6B;
+      --gold:  #B8935A;
+      --forest: #2F5A3E;
+      --warm:  #FAF9F7;
+      --line:  #E8E0D5;
+      --taupe: #C4B8A8;
+    }
+
+    body {
+      background: var(--warm);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+    }
+
+    /* ── Header ── */
+    header {
+      border-bottom: 1px solid var(--line);
+      padding: 28px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: white;
+    }
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 300;
+      color: var(--ink);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+    .logo span { color: var(--gold); }
+    header nav a {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mink);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    header nav a:hover { color: var(--gold); }
+
+    /* ── Hero ── */
+    .hero {
+      text-align: center;
+      padding: 80px 40px 64px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(36px, 6vw, 56px);
+      font-weight: 300;
+      color: var(--ink);
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+    .hero-sub {
+      font-size: 14px;
+      color: var(--mink);
+      max-width: 480px;
+      margin: 0 auto;
+      line-height: 1.9;
+    }
+    .ornament {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      justify-content: center;
+      margin: 32px auto 0;
+    }
+    .ornament-line { height: 1px; width: 48px; background: var(--gold); opacity: 0.4; }
+    .ornament-dot  { width: 4px; height: 4px; border-radius: 50%; background: var(--gold); opacity: 0.6; }
+
+    /* ── Content ── */
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 40px 100px;
+    }
+
+    .updated {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      margin-bottom: 56px;
+    }
+
+    section { margin-bottom: 52px; }
+
+    section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    section h2::before {
+      content: '';
+      display: inline-block;
+      width: 22px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.6;
+      flex-shrink: 0;
+    }
+
+    section p {
+      font-size: 14px;
+      color: #4A3F38;
+      line-height: 2;
+      margin-bottom: 14px;
+    }
+    section p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0;
+    }
+    ul li {
+      font-size: 14px;
+      color: #4A3F38;
+      line-height: 2;
+      padding-left: 20px;
+      position: relative;
+    }
+    ul li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      font-size: 8px;
+      color: var(--gold);
+      top: 8px;
+      opacity: 0.7;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid var(--line);
+      margin: 52px 0;
+    }
+
+    a { color: var(--forest); text-decoration: none; font-weight: 400; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 32px 36px;
+      margin-top: 52px;
+      text-align: center;
+    }
+    .contact-card p {
+      font-size: 13px;
+      color: var(--mink);
+      margin-bottom: 12px;
+    }
+    .contact-card a {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--gold);
+    }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 40px;
+      text-align: center;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--taupe);
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 20px 24px; }
+      .hero  { padding: 56px 24px 48px; }
+      .content { padding: 48px 24px 80px; }
+      footer { padding: 24px; }
+    }
+      .short { background: #F6F9F2; border: 1px solid #C7D5BC; border-radius: 14px; padding: 22px 26px; margin-bottom: 52px; }
+    .short h2 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 500; margin-bottom: 8px; color: var(--forest); }
+    .short li, section li { color: #2F3A30; }
+    header nav a + a { margin-left: 22px; }
+    strong { font-weight: 500; color: var(--ink); }
+  
+    .optin{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;margin:18px 0 8px;max-width:520px}
+    .optin .lab{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mink);margin-bottom:12px}
+    .optin .row{display:flex;gap:12px;align-items:flex-start}
+    .optin .box{width:22px;height:22px;border:2px solid var(--forest);border-radius:6px;flex-shrink:0;margin-top:3px;background:#fff}
+    .optin .t{font-weight:400;color:var(--ink)}
+    .optin .d{font-size:13px;color:var(--mink);line-height:1.6;margin-top:4px}
+    .optin .field{border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--taupe);margin-bottom:14px;font-size:14px}
+    .sample{background:#E9E9EB;border-radius:18px;padding:10px 14px;max-width:420px;margin:8px 0;font-family:-apple-system,'Helvetica Neue',sans-serif;font-size:15px;line-height:1.4;color:#000}
+  </style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/icon/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/icon/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icon/apple-touch-icon.png">
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="https://clearbride.app">Clear<span>Bride</span></a>
+    <nav><a href="/terms.html">Terms</a><a href="https://clearbride.app">Back to App</a></nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-eyebrow">Text messages</div>
+    <h1>Wedding-Day Text Updates</h1>
+    <p class="hero-sub">How guests choose to get wedding-day texts from a couple using ClearBride, what they&#x27;ll receive, and how to stop them at any time.</p>
+    <div class="ornament"><div class="ornament-line"></div><div class="ornament-dot"></div><div class="ornament-line"></div></div>
+  </div>
+
+  <div class="content">
+    <div class="updated">Last updated: December 13, 2026</div>
+
+    <section>
+      <h2>What this is</h2>
+      <p>ClearBride is a wedding planning app. Couples on ClearBride Premium can send short, informational text updates about their own wedding to guests who asked for them: day-of schedule reminders, ceremony start times, location or weather changes, and a thank-you after the event. Every text begins with the couple&#x27;s names. No marketing or promotional messages are ever sent.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>How guests opt in</h2>
+      <p>Guests opt in on the couple&#x27;s RSVP form, which they reach from the couple&#x27;s wedding website or RSVP link. The box starts unticked; a guest only gets texts if they tick it themselves and enter their mobile number. This is how it appears on the form:</p>
+      <div class="optin">
+        <div class="lab">On the RSVP form</div>
+        <div class="field">Mobile number</div>
+        <div class="row"><div class="box" aria-hidden="true"></div><div><div class="t">Text me wedding-day updates from Olivia &amp; James</div>
+        <div class="d">About 3 to 6 texts on and around the wedding day. Message and data rates may apply. Reply STOP to opt out, HELP for help. <a href="/privacy">Privacy Policy</a> &middot; <a href="/terms">Terms</a></div></div></div>
+      </div>
+      <p style="font-size:13px;color:var(--mink)">Example shown with sample names. The couple&#x27;s own names appear on their form.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>What guests receive</h2>
+      <p>About 3 to 6 texts per guest, on and around a single wedding date, sent only between 8am and 9pm in the wedding&#x27;s local time zone. For example:</p>
+      <div class="sample">Olivia &amp; James: Good morning! Today&#x27;s the day. Shuttles leave the Juniper Hotel at 3:15pm and the ceremony starts at 4:00pm. See you soon! Reply STOP to opt out.</div>
+      <div class="sample">Olivia &amp; James: Thank you so much for celebrating with us yesterday. We loved every minute! Reply STOP to opt out.</div>
+      <p>Message and data rates may apply. Carriers are not liable for delayed or undelivered messages.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>Stopping texts and getting help</h2>
+      <p>Reply <strong>STOP</strong> to any message and you&#x27;ll get one confirmation, then no more texts. Reply <strong>HELP</strong> for help, or email <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a>.</p>
+    </section>
+    <hr class="divider" />
+    <section>
+      <h2>Your privacy</h2>
+      <p><strong>No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.</strong> Text messaging opt-in data and consent are never shared with or sold to anyone. A guest&#x27;s number is used only to deliver that couple&#x27;s wedding texts. Read our full <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms</a>.</p>
+    </section>
+
+    <div class="contact-card">
+      <p>Questions about texts? We read every message.</p>
+      <a href="mailto:clearbride@gmail.com">clearbride@gmail.com</a>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 ClearBride &nbsp;·&nbsp; <a href="/terms.html">Terms</a> &nbsp;·&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="/sms-updates">Text updates</a> &nbsp;·&nbsp; <a href="https://clearbride.app">clearbride.app</a>
+  </footer>
+
+</body>
+</html>
