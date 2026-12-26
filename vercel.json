@@ -38,10 +38,6 @@
       "dest": "/testimonials.html"
     },
     {
-      "src": "/sms-updates",
-      "dest": "/sms-updates.html"
-    },
-    {
       "src": "/(.*)",
       "dest": "/$1"
     }
